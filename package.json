@@ -1,5 +1,5 @@
 {
-  "name": "portfoliov2",
+  "name": "MakeTraci",
   "version": "1.0.0",
   "description": "--- title: Hello this is my heading description: I am testing out frontmatter --- # {{ title }} # {{ description }}",
   "main": "index.js",
@@ -10,7 +10,8 @@
     "watch:eleventy": "eleventy --serve",
     "build:eleventy": "ELEVENTY_ENV=development eleventy",
     "start": "npm run watch:eleventy & npm run watch:sass",
-    "build": "npm run build:eleventy & npm run build:sass"
+    "build": "npm run build:eleventy & npm run build:sass",
+    "serve": "npx eleventy --serve"
   },
   "keywords": [],
   "author": "",
