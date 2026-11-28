@@ -9,8 +9,7 @@
     "build:sass": "sass src/static/scss:public/static/css",
     "watch:eleventy": "eleventy --serve",
     "build:eleventy": "ELEVENTY_ENV=development eleventy",
-    "start": "npm run watch:eleventy & npm run watch:sass",
-    "build": "npm run build:eleventy & npm run build:sass",
+    "build": "eleventy",
     "serve": "npx eleventy --serve"
   },
   "keywords": [],
@@ -18,7 +17,9 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.8",
     "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
   }
 }
