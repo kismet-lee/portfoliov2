@@ -361,6 +361,10 @@ section {
   filter: grayscale(100%);
 }
 
+.about-pic-horizontal {
+  display:none;
+  }
+
 .arrow {
   position: absolute;
   right: -5rem;

@@ -6,6 +6,7 @@
   .about-containers {
     flex-wrap: wrap;
   }
+
 }
 @media screen and (max-width: 1200px) {
   #desktop-nav {
@@ -47,6 +48,18 @@
     margin-top: 0;
   }
 
+  .about-pic {
+  display:none;
+  }
+
+  .about-pic-horizontal {
+  display:flex;
+  }
+
+  .section-container > .section__pic-container {
+    width: 100%;
+    justify-content: center;
+  }
 
   .workshop-container {
     align-items: center;
