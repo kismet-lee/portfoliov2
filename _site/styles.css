@@ -597,6 +597,7 @@ footer p {
 
 .blog-img{
   width: 100%;
+  border-radius: 8px;
 }
 
  .blog-posts-list {
