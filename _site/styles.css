@@ -638,6 +638,10 @@ footer p {
   background: var(--primary-color-2);
 }
 
+.blog-link {
+  text-decoration: none;
+}
+
  /**ANIMATIONS**/
 
  /**BLOG ANIMATIONS**/
