@@ -4,7 +4,7 @@ title: Welcome to my blog
 description: Welcome to my portfolio blog, I will be covering my experience and thoughts in the tech, design, and education space.
 author: Traci
 featuredImage: /blog-images/welcome.webp
-date: 2026-12-02 T14:39:00 +09:00
+date: 2026-12-02T14:39:00 +09:00
 tag: posts
 categories: ["Updates", "Web Development"]
 draft: false
