@@ -1,0 +1,73 @@
+# ==========================================
+# 1. Standard Search & AEO (Answer Engine Optimization)
+# Allows search indexing and AI search citations
+# ==========================================
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# OpenAI ChatGPT Search (AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI User-Triggered Browsing
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude Search (AEO)
+User-agent: Claude-SearchBot
+Allow: /
+
+# Perplexity Search (AEO)
+User-agent: PerplexityBot
+Allow: /
+
+# ==========================================
+# 2. Block AI Model Training
+# Prevents bots from training foundation models on your content
+# ==========================================
+
+# Unified IETF AI Training Opt-Out Directive (Anthropic, OpenAI, Google, Microsoft)
+User-agent: __usage_ai-training
+Disallow: /
+
+# OpenAI Training
+User-agent: GPTBot
+Disallow: /
+
+# Google Gemini / Vertex AI Training (Does not affect Google Search or AI Overviews)
+User-agent: Google-Extended
+Disallow: /
+
+# Anthropic Training
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Common Crawl (Used to train many open-source and commercial LLMs)
+User-agent: CCBot
+Disallow: /
+
+# Meta / Facebook AI Training
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# ByteDance / TikTok AI Training
+User-agent: Bytespider
+Disallow: /
+
+# Apple AI Training (Allows Applebot search, blocks AI training)
+User-agent: Applebot-Extended
+Disallow: /
+
+# ==========================================
+# 3. Sitemap
+# ==========================================
+Sitemap: https://maketraci.work/sitemap.xml
