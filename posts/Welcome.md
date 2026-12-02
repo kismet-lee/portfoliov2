@@ -2,8 +2,9 @@
 layout: layouts/post.njk
 title: Welcome to my blog
 description: Welcome to my portfolio blog, I will be covering my experience and thoughts in the tech, design, and education space.
+author: Traci
 featuredImage: /blog-images/welcome.webp
-date: 2026-12-02T14:39:00 +09:00
+date: 2026-12-02 T14:39:00 +09:00
 tag: posts
 categories: ["Updates", "Web Development"]
 draft: false
@@ -15,7 +16,7 @@ While working on my projects and workshops,  I thought about topics that I wante
 
 The next portfolio change will be turning my home page into an .njk template like my other pages. I will then add a featured blog section utilizing 11ty again and remove the “experience” section. I don’t feel it’s necessary, and it’s just clutter at this point. The color palette will stay black and white, but I’m thinking of an accent color. I do think I’ll go with a red. Figuring out how that will be implemented in the overall design, so I hope you’ll stay to see the growth of my work!
 
-I’ve had a lot of fun and struggle learning about 11ty/eleventy, but the fun and struggle won’t end there. There are still many ways to use this static site generator, and it will open up possibilities for future projects that I’ll work on. I’m not a veteran at web development, but I know enough to keep it interesting! I’ve had many experiences where I was able to mess around with storybook, tailwind and website builders like webflow! I’m taking that experience and joining the fight to advocate for a faster and more sovereign internet. Not only that, I hope to inspire others around me to put their learning and understanding first. I can’t change the entire world, but I can make a positive change in my community with meaningful education and craftsmanship. 
+I’ve had a lot of fun and struggle learning about [11ty/eleventy](https://www.11ty.dev/), but the fun and struggle won’t end there. There are still many ways to use this static site generator, and it will open up possibilities for future projects that I’ll work on. I’m not a veteran at web development, but I know enough to keep it interesting! I’ve had many experiences where I was able to mess around with [Storybook](https://storybook.js.org/), [tailwind css](https://tailwindcss.com/) and website builders like [webflow](https://webflow.com/) in the past. I’m taking that experience and joining the fight to advocate for a faster and more sovereign internet. Not only that, I hope to inspire others around me to put their learning and understanding first. I can’t change the entire world, but I can make a positive change in my community with meaningful education and craftsmanship. 
 
 If you have any feedback on my portfolio, I would love to hear and consider it. If you’re interested in working together, you can contact me. Please email me by clicking one of the links below.
 
