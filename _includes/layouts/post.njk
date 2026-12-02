@@ -3,7 +3,7 @@ layout: layouts/base.njk
 ---
 <article class="blog-post">
 <h2>{{ title }}</h2>
-<h3>{{ date }}</h3>
+<h3 style="font-weight:400; color: --primary-color-3: rgb(74, 74, 74);">{{ date }}</h3>
 <img src="{{ featuredImage | url }}" alt="{{title}}" class="blog-img"/>
 <p>{{ content | safe }}</p>
 </article>

@@ -3,4 +3,5 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("mediaqueries.css");
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.addPassthroughCopy("script.js");
+  eleventyConfig.addPassthroughCopy("blog-images");
 };
