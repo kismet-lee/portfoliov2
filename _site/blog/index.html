@@ -15,7 +15,7 @@
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://maketraci.work/blog/"
+      content="/blog/{% if pagination.pageNumber &gt; 0 %}page-{{ pagination.pageNumber }}/{% endif %}index.html"
     />
     <meta property="og:title" content="MakeTraci Blog" />
     <meta
