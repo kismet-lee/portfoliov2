@@ -18,7 +18,7 @@ keywords:
     - portfolio website
 og:
   type: "article"
-  image: "https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome.webp"
+  image: "https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome_blog.webp"
   url: "www.maketraci.work/blog"
 draft: false
 ---
