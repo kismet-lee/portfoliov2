@@ -7,6 +7,7 @@ author:
     email: maketraci@gmail.com
     url: www.maketraci.work
 featuredImage: /blog-images/welcome.webp
+imageAlt: "Welcome image for MakeTraci's (Traci's) first blog post."
 date: 2026-12-02T14:39:00 +09:00
 tag: posts
 categories: ["Updates", "Web Development"]
