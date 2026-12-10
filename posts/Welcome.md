@@ -17,9 +17,8 @@ keywords:
     - portfolio website
 og:
   type: "article"
-  image: "/blog-images/welcome.webp"
-  url: "https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome.webp"
-excerpt: "I can’t change the entire world, but I can make a positive change in my immediate community with meaningful education and craftsmanship."
+  image: "https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome.webp"
+  url: "www.maketraci.work/blog"
 draft: false
 ---
 

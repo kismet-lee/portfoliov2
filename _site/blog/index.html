@@ -8,7 +8,7 @@
      <meta name="title" content="MakeTraci Blog" />
     <meta
       name="description"
-      content="Interested in knowing what Traci is up to? Check out her recent blog posts!"
+      content="Can we talk about like, the design, educational, and technological state of the world right now?"
     />
 
     <!-- Open Graph / Facebook -->
@@ -20,30 +20,30 @@
     <meta property="og:title" content="MakeTraci Blog" />
     <meta
       property="og:description"
-      content="Interested in knowing what Traci is up to? Check out her recent blog posts!"
+      content="Can we talk about like, the design, educational, and technological state of the world right now?"
     />
     <meta
       property="og:image"
-      content="https://raw.githubusercontent.com/kismet-lee/portfolio/refs/heads/main/assets/web-image.webp"
+      content="https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome.webp"
     />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta
       property="twitter:url"
-      content="https://maketraci.work/blog/"
+      content="/blog/{% if pagination.pageNumber &gt; 0 %}page-{{ pagination.pageNumber }}/{% endif %}index.html"
     />
     <meta
       property="twitter:title"
-      content="MakeTraci"
+      content="MakeTraci Blog"
     />
     <meta
       property="twitter:description"
-      content="Interested in knowing what Traci is up to? Check out her recent blog posts!"
+      content="Can we talk about like, the design, educational, and technological state of the world right now?"
     />
     <meta
       property="twitter:image"
-      content="https://raw.githubusercontent.com/kismet-lee/portfolio/refs/heads/main/assets/web-image.webp"
+      content="https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome.webp"
     />
     <title>MakeTraci Blog</title>
     <!-- Meta Tags Generated with https://metatags.io -->
@@ -65,6 +65,7 @@
   "gender": "Female"
 }
 </script>
+
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 
 </head>
