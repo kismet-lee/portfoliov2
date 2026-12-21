@@ -18,8 +18,8 @@ keywords:
     - portfolio website
 og:
   type: "article"
-  image: "https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome_blog.jpg"
-  url: "www.maketraci.work/blog"
+  image: "https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/_site/blog-images/thank_you.jpg"
+  url: "https://maketraci.work/posts/thank-you/"
 draft: false
 ---
 
