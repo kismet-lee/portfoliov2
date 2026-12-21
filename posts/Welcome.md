@@ -19,7 +19,7 @@ keywords:
 og:
   type: "article"
   image: "https://raw.githubusercontent.com/kismet-lee/portfoliov2/refs/heads/main/blog-images/welcome_blog.jpg"
-  url: "www.maketraci.work/blog"
+  url: "https://maketraci.work/posts/welcome/"
 draft: false
 ---
 
