@@ -1,14 +1,14 @@
 ---
 layout: layouts/post.njk
 title: "Thank you for the support!"
-description: "2026 was a successful and revealing year for the Web Design and Development workshops. I'm looking forward to forming more relationships next year through these workshops!"
+description: "Committing to this project has helped me learn I’m more capable than I thought. It took a lot of trust in myself to stay committed."
 author:
     name: Traci
     email: maketraci@gmail.com
     url: www.maketraci.work
 featuredImage: /blog-images/thank_you.jpg
-alt: "Welcome image for MakeTraci's (Traci's) first blog post."
-date: 2026-12-15T14:30:00 +09:00
+alt: "Image for the thank you blog post."
+date: 2026-12-21T14:30:00 +09:00
 tag: posts
 categories: ["Updates", "Web Development"]
 keywords: 
@@ -36,5 +36,6 @@ Constantly waiting for people to recognize your work or give you a handout is th
 Holding a workshop every two months has been sustainable for me, as I’m the only one planning and producing them. Committing to this project has helped me learn I’m more capable than I thought. It took a lot of trust in myself to stay committed, so I built everything brick by brick. Not without mistakes, of course. Because I have a higher level of trust in myself, I feel I can take more informed risks and be adaptable when a mistake happens. I've accumulated a lot of wisdom this year through the workshops, and I'll only get more.
 
 ## I’ll see you in 2027
-There is still a lot of work to do. I have a lot of plans besides producing the Web Design and Development Workshops. I’m finding my own rhythm with everything. As long as I go at my own pace with my projects, they will remain manageable for me and successful. I’m excited for what the future holds, but for now I will relax knowing that I’ve done my best this year. Thank you to everyone who supported the Web Design and Development Workshops this year. Ready to crank it up in year 2?
-![The last Web Design and Development Workshop of 2026](path/to/image.png)
+There is still a lot of work to do. I have a lot of plans besides producing the Web Design and Development Workshops. I’m finding my own rhythm with everything. As long as I go at my own pace with my projects, they will remain manageable for me and successful. I’m excited for what the future holds, but for now I will relax knowing that I’ve done my best this year. Thank you to everyone who supported the Web Design and Development Workshops this year. Ready to crank it up in year 2? [Sign up for the February 2027 Web Design and Development workshop](https://forms.gle/tsJt7W3a4vi8FG7HA), and let's learn more about coding and design! We will continue working on our small "link tree" project by adding colors and images through code. You will learn about new tools such as color palette creators, how to add fonts, gradients, how to add links and more! 
+
+![The last Web Design and Development Workshop of 2026](/blog-images/thank_you1.jpg)
