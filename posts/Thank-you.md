@@ -38,4 +38,4 @@ Holding a workshop every two months has been sustainable for me, as I’m the on
 ## I’ll see you in 2027
 There is still a lot of work to do. I have a lot of plans besides producing the Web Design and Development Workshops. I’m finding my own rhythm with everything. As long as I go at my own pace with my projects, they will remain manageable for me and successful. I’m excited for what the future holds, but for now I will relax knowing that I’ve done my best this year. Thank you to everyone who supported the Web Design and Development Workshops this year. Ready to crank it up in year 2? [Sign up for the February 2027 Web Design and Development workshop](https://forms.gle/tsJt7W3a4vi8FG7HA), and let's learn more about coding and design! We will continue working on our small "link tree" project by adding colors and images through code. You will learn about new tools such as color palette creators, how to add fonts, gradients, how to add links and more! 
 
-![The last Web Design and Development Workshop of 2026](/blog-images/thank_you1.jpg)
+<img src="/blog-images/thank_you1.jpg" alt="The last Web Design and Development workshop of 2026!" class="blog-img">
